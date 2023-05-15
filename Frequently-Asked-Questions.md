@@ -10,7 +10,7 @@
 
 ### Why isn't Bluetooth working?
 
-The Open Trickler software [won't advertise on Bluetooth until it detects the scale](https://github.com/ammolytics/projects/blob/develop/trickler/peripheral/lib/index.js#L63-L72). This can confuse people the most who try to boot up and test a device that's not connected to a scale.
+The Open Trickler software [won't advertise on Bluetooth until it detects the scale](https://github.com/ammolytics/open-trickler-peripheral/blob/develop/trickler/ble_v1.py#L353-L361). This can confuse people the most who try to boot up and test a device that's not connected to a scale.
 
 Assuming you do have a supported scale connected, here are a few other debug tips:
 
