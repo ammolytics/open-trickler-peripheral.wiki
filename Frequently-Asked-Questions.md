@@ -69,7 +69,7 @@ Personally, I don't care for the powder drop design of the AutoTrickler and I'm 
 
 Like any other trickler, the Open Trickler is sensitive to the angle at which the trickler tube is positioned in relation with the ground.
 
-A positive angle (tip towards the sky) will despense slow.  
+A positive angle (tip towards the sky) will dispense slow.  
 A negative angle (tip towards the ground) will dispense fast.  
 
 Even if you find the perfect angle for a given powder, you may need to adjust for different powders.  
